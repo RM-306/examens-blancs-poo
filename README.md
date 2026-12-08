@@ -22,4 +22,14 @@ Hors programme, donc absents des sujets : encapsulation, méthodes magiques, mé
 | 2 | `Playlist` | `Etudiant` / `Promotion` | [sujet](Examen_blanc_POO_2.md) | [corrigé](Examen_blanc_POO_2_corrige.md) |
 | 3 | `Stock` | `Robot` / `Atelier` | [sujet](Examen_blanc_POO_3.md) | [corrigé](Examen_blanc_POO_3_corrige.md) |
 
+## Annale
+
+| Date | Exercice 2 (programme à comprendre) | Exercice 3 (classe) | Sujet | Corrigé |
+|---|---|---|---|---|
+| 03/12/2025 | `Livre` / `Auteur` | `Puissance4` | [sujet](Examen_POO_2025-12-03.md) | [corrigé](Examen_POO_2025-12-03_corrige.md) |
+
+Le sujet de l'examen du 03/12/2025 a été retranscrit à partir de photos, et la figure du puissance 4 a été redessinée. Son corrigé n'est pas officiel. Dans ce sujet, l'ordre des exercices 2 et 3 est inversé par rapport aux examens blancs, et le barème est sur 23 points, dont 3 points bonus.
+
+---
+
 Faites chaque sujet seul, en 1h30, avant de lire le corrigé. Toutes les réponses des corrigés ont été vérifiées en exécutant le code.

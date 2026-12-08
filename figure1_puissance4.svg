@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 620" width="360" height="310">
+  <!-- Grille 6 x 7 relevée sur la photo du sujet (ligne 1 = haut) -->
+  <!-- J = jeton clair (jaune), R = jeton foncé (rouge), . = vide -->
+  <!-- 1 . . . . . . .   2 . . . . . . .   3 . . J . . . .        -->
+  <!-- 4 . . R J R . .   5 . J R R J . .   6 R J J J R R .        -->
+  <rect x="0" y="0" width="720" height="620" rx="24" fill="#1f3c88"/>
+  <g fill="#ffffff" stroke="#14295e" stroke-width="4">
+    <circle cx="70" cy="70" r="38"/><circle cx="167" cy="70" r="38"/><circle cx="264" cy="70" r="38"/><circle cx="361" cy="70" r="38"/><circle cx="458" cy="70" r="38"/><circle cx="555" cy="70" r="38"/><circle cx="652" cy="70" r="38"/>
+    <circle cx="70" cy="166" r="38"/><circle cx="167" cy="166" r="38"/><circle cx="264" cy="166" r="38"/><circle cx="361" cy="166" r="38"/><circle cx="458" cy="166" r="38"/><circle cx="555" cy="166" r="38"/><circle cx="652" cy="166" r="38"/>
+    <circle cx="70" cy="262" r="38"/><circle cx="167" cy="262" r="38"/><circle cx="361" cy="262" r="38"/><circle cx="458" cy="262" r="38"/><circle cx="555" cy="262" r="38"/><circle cx="652" cy="262" r="38"/>
+    <circle cx="70" cy="358" r="38"/><circle cx="167" cy="358" r="38"/><circle cx="555" cy="358" r="38"/><circle cx="652" cy="358" r="38"/>
+    <circle cx="70" cy="454" r="38"/><circle cx="555" cy="454" r="38"/><circle cx="652" cy="454" r="38"/>
+    <circle cx="652" cy="550" r="38"/>
+  </g>
+  <g fill="#f5c400" stroke="#b38f00" stroke-width="4">
+    <circle cx="264" cy="262" r="38"/>
+    <circle cx="361" cy="358" r="38"/>
+    <circle cx="167" cy="454" r="38"/><circle cx="458" cy="454" r="38"/>
+    <circle cx="167" cy="550" r="38"/><circle cx="264" cy="550" r="38"/><circle cx="361" cy="550" r="38"/>
+  </g>
+  <g fill="#d62828" stroke="#8f1b1b" stroke-width="4">
+    <circle cx="264" cy="358" r="38"/><circle cx="458" cy="358" r="38"/>
+    <circle cx="264" cy="454" r="38"/><circle cx="361" cy="454" r="38"/>
+    <circle cx="70" cy="550" r="38"/><circle cx="458" cy="550" r="38"/><circle cx="555" cy="550" r="38"/>
+  </g>
+</svg>
