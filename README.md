@@ -22,13 +22,16 @@ Hors programme, donc absents des sujets : encapsulation, méthodes magiques, mé
 | 2 | `Playlist` | `Etudiant` / `Promotion` | [sujet](Examen_blanc_POO_2.md) | [corrigé](Examen_blanc_POO_2_corrige.md) |
 | 3 | `Stock` | `Robot` / `Atelier` | [sujet](Examen_blanc_POO_3.md) | [corrigé](Examen_blanc_POO_3_corrige.md) |
 
-## Annale
+## Annales
 
-| Date | Exercice 2 (programme à comprendre) | Exercice 3 (classe) | Sujet | Corrigé |
+| Date | Classe à implémenter | Programme à comprendre | Sujet | Corrigé |
 |---|---|---|---|---|
-| 03/12/2025 | `Livre` / `Auteur` | `Puissance4` | [sujet](Examen_POO_2025-12-03.md) | [corrigé](Examen_POO_2025-12-03_corrige.md) |
+| 03/12/2025 | `Puissance4` (exercice 3) | `Livre` / `Auteur` (exercice 2) | [sujet](Examen_POO_2025-12-03.md) | [corrigé](Examen_POO_2025-12-03_corrige.md) |
+| 09/03/2026 (2e session) | `Morpion` (exercice 2) | `Point` / `Rectangle` (exercice 3) | [sujet](Examen_POO_2026-03-09.md) | [corrigé](Examen_POO_2026-03-09_corrige.md) |
 
-Le sujet de l'examen du 03/12/2025 a été retranscrit à partir de photos, et la figure du puissance 4 a été redessinée. Son corrigé n'est pas officiel. Dans ce sujet, l'ordre des exercices 2 et 3 est inversé par rapport aux examens blancs, et le barème est sur 23 points, dont 3 points bonus.
+Les corrigés des annales ne sont pas officiels.
+- **03/12/2025** : le sujet a été retranscrit à partir de photos, et la figure du puissance 4 a été redessinée. Le barème est sur 23 points, dont 3 points bonus.
+- **09/03/2026** : le sujet a été retranscrit à partir du PDF, et la figure du morpion a été redessinée. Le barème est sur 22 points, dont 2 points bonus.
 
 ---
 
