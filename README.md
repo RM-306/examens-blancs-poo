@@ -28,10 +28,12 @@ Hors programme, donc absents des sujets : encapsulation, méthodes magiques, mé
 |---|---|---|---|---|
 | 03/12/2025 | `Puissance4` (exercice 3) | `Livre` / `Auteur` (exercice 2) | [sujet](Examen_POO_2025-12-03.md) | [corrigé](Examen_POO_2025-12-03_corrige.md) |
 | 09/03/2026 (2e session) | `Morpion` (exercice 2) | `Point` / `Rectangle` (exercice 3) | [sujet](Examen_POO_2026-03-09.md) | [corrigé](Examen_POO_2026-03-09_corrige.md) |
+| 09/12/2026 | `Cours`, à partir d'une fonction (exercice 1) | `Equipage` / `Personne` (exercice 2) | [sujet](Examen_POO_2026-12-09.md) | [corrigé](Examen_POO_2026-12-09_corrige.md) |
 
 Les corrigés des annales ne sont pas officiels.
 - **03/12/2025** : le sujet a été retranscrit à partir de photos, et la figure du puissance 4 a été redessinée. Le barème est sur 23 points, dont 3 points bonus.
 - **09/03/2026** : le sujet a été retranscrit à partir du PDF, et la figure du morpion a été redessinée. Le barème est sur 22 points, dont 2 points bonus.
+- **09/12/2026** : le sujet a été retranscrit à partir de photos. Ce format est différent : l'examen dure 1h, aucun document n'est autorisé, et il ne comporte que 2 exercices (12 + 8 = 20 points).
 
 ---
 
