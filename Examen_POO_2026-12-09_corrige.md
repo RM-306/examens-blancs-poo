@@ -137,7 +137,7 @@ Comment ça marche :
         return noms
 ```
 
-Tant qu'il reste des cours à traiter, on en prend un. S'il est nouveau, on note son nom et on ajoute ses propres prérequis à la liste. Ne pas recopier `self.prerequis` avec `a_traiter = self.prerequis` : les `pop()` videraient la vraie liste des prérequis du cours (même piège que dans l'examen blanc n°2).
+Tant qu'il reste des cours à traiter, on en prend un. S'il est nouveau, on note son nom et on ajoute ses propres prérequis à la liste. Ne pas recopier `self.prerequis` avec `a_traiter = self.prerequis` : les deux noms désigneraient la même liste, et les `pop()` videraient la vraie liste des prérequis du cours.
 
 **Exécution vérifiée** : pour « Imagerie Médicale », les deux versions renvoient les 6 cours attendus par l'énoncé, chacun une seule fois (dans un ordre différent, ce que l'énoncé autorise). Pour « Apprentissage pour la commande », on obtient `['Commande', 'Dynamique', 'ROS', 'Deep Learning', 'Intro IA', 'Python', 'Optimisation']`.
 

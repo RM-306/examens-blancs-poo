@@ -35,6 +35,14 @@ Les corrigés des annales ne sont pas officiels.
 - **09/03/2026** : le sujet a été retranscrit à partir du PDF, et la figure du morpion a été redessinée. Le barème est sur 22 points, dont 2 points bonus.
 - **09/12/2026** : le sujet a été retranscrit à partir de photos. Ce format est différent : l'examen dure 1h, aucun document n'est autorisé, et il ne comporte que 2 exercices (12 + 8 = 20 points).
 
+## Fiches de révision
+
+| Fiche | Contenu |
+|---|---|
+| [Révision de l'oral du projet](Revision_oral_projet.md) | Où est stockée chaque information, quand chaque méthode est appelée, modifications à faire en direct, idées de fonctionnalités, pièges. |
+| [Méthode du gradient à pas optimal](gradient_pas_optimal_deux_methodes.md) | Une itération par minimisation directe, puis par les multiplicateurs de Lagrange. |
+| [Capteurs](Fiche_Revision_Capteurs.md) | Fiche de révision sur les capteurs. |
+
 ---
 
 Faites chaque sujet seul, en 1h30, avant de lire le corrigé. Toutes les réponses des corrigés ont été vérifiées en exécutant le code.
