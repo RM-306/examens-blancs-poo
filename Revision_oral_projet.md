@@ -1218,3 +1218,5 @@ Cache la colonne de droite et réponds en **ouvrant le code**.
 - [ ] VS Code ouvert sur le dossier du projet, avec ces onglets déjà ouverts : `main.py`, `constants.py`, `game_controller.py`, `game_model.py`, `car.py`, `circuit.py`, `race_progress.py`, `game_view.py`.
 - [ ] Le terminal de VS Code ouvert dans le dossier du projet, pour `python main.py` et `git restore .`.
 - [ ] Après une modification en direct, lancer le jeu pour **montrer que ça marche**.
+
+Bonne Chance
